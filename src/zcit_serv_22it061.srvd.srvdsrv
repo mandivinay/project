@@ -1,0 +1,5 @@
+@EndUserText.label: 'Retail Billing Service 22AD070'
+define service ZCIT_SERV_22IT061 {
+  expose ZCIT_I_HDR_22IT061 as BillHeader;
+  expose ZCIT_I_ITM_22IT061 as BillItem;
+}
